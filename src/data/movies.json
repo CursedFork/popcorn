@@ -37746,6 +37746,45 @@
   },
   {
     "number": 996,
+    "myTitle": "The Hunger Games: Sunrise on the Reaping",
+    "input": {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": 2026,
+      "override": null
+    },
+    "tmdbId": 1300968,
+    "officialTitle": "The Hunger Games: Sunrise on the Reaping",
+    "releaseDate": "2026-11-18",
+    "year": 2026,
+    "decade": "2020s",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+    "posterPath": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+    "stars": [
+      "Joseph Zada",
+      "Jesse Plemons",
+      "Mckenna Grace",
+      "Ralph Fiennes",
+      "Glenn Close"
+    ],
+    "directors": [
+      "Francis Lawrence"
+    ],
+    "studios": [
+      "Lionsgate",
+      "Color Force",
+      "about:blank",
+      "Studio Babelsberg"
+    ],
+    "status": "matched",
+    "fetchedAt": "2026-12-08"
+  },
+  {
+    "number": 997,
     "myTitle": "Avengers: Doomsday",
     "input": {
       "title": "Avengers: Doomsday",
