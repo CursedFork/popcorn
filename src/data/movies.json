@@ -37785,6 +37785,81 @@
   },
   {
     "number": 997,
+    "myTitle": "Violent Night",
+    "input": {
+      "title": "Violent Night",
+      "year": 2022,
+      "override": null
+    },
+    "tmdbId": 899112,
+    "officialTitle": "Violent Night",
+    "releaseDate": "2022-11-30",
+    "year": 2022,
+    "decade": "2020s",
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "overview": "When a team of mercenaries breaks into a wealthy family compound on Christmas Eve, taking everyone inside hostage, the team isn’t prepared for a surprise combatant: Santa Claus is on the grounds, and he’s about to show why this Nick is no saint.",
+    "posterPath": "/e8CpMgdyihz9Td7amQDqubPuzfN.jpg",
+    "stars": [
+      "David Harbour",
+      "John Leguizamo",
+      "Beverly D'Angelo",
+      "Alex Hassell",
+      "Alexis Louder"
+    ],
+    "directors": [
+      "Tommy Wirkola"
+    ],
+    "studios": [
+      "87North Productions",
+      "Universal Pictures"
+    ],
+    "status": "matched",
+    "fetchedAt": "2026-12-18"
+  },
+  {
+    "number": 998,
+    "myTitle": "The Prestige",
+    "input": {
+      "title": "The Prestige",
+      "year": 2006,
+      "override": null
+    },
+    "tmdbId": 1124,
+    "officialTitle": "The Prestige",
+    "releaseDate": "2006-10-19",
+    "year": 2006,
+    "decade": "2000s",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "overview": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
+    "posterPath": "/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+    "stars": [
+      "Hugh Jackman",
+      "Christian Bale",
+      "Michael Caine",
+      "Piper Perabo",
+      "Rebecca Hall"
+    ],
+    "directors": [
+      "Christopher Nolan"
+    ],
+    "studios": [
+      "Warner Bros. Pictures",
+      "Touchstone Pictures",
+      "Newmarket Films",
+      "Syncopy"
+    ],
+    "status": "matched",
+    "fetchedAt": "2026-12-18"
+  },
+  {
+    "number": 999,
     "myTitle": "Avengers: Doomsday",
     "input": {
       "title": "Avengers: Doomsday",
