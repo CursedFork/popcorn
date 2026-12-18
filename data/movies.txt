@@ -980,26 +980,27 @@
 977. The Year I Started Masturbating
 978. How do you Know
 979. Gerald’s Game
-980. Along Came Polly
-981. Mudborn
-982. License to Wed
-983. Cosmic Princess Kaguya
-984. Casino
-985. Gaslit by my Husband
-986. Rain Man
-987. Blended
-988. Deadstream
-989. Zombieland 2: Double Tap
-990. Saw X
-991. Obsession
-992. Spider-Man Brand New Day
-993. Karen
-994. The Housemaid
-995. Backrooms (2026)
-996. The Hunger Games: Sunrise on the Reaping (2026)
-997. Violent Night (2022)
-998. The Prestige (2006)
-999. Avengers: Doomsday
+980. Regretting You (2025)
+981. Along Came Polly
+982. Mudborn
+983. License to Wed
+984. Cosmic Princess Kaguya
+985. Casino
+986. Gaslit by my Husband
+987. Rain Man
+988. Blended
+989. Deadstream
+990. Zombieland 2: Double Tap
+991. Saw X
+992. Obsession
+993. Spider-Man Brand New Day
+994. Karen
+995. The Housemaid
+996. Backrooms (2026)
+997. The Hunger Games: Sunrise on the Reaping (2026)
+998. Violent Night (2022)
+999. The Prestige (2006)
+1000. Avengers: Doomsday
 
 # Dropped on purpose, so they have no number here. To bring one back, add it as a numbered line
 # wherever you want it in the order (the lines after it move down by one when you renumber).

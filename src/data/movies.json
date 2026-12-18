@@ -37145,6 +37145,45 @@
   },
   {
     "number": 980,
+    "myTitle": "Regretting You",
+    "input": {
+      "title": "Regretting You",
+      "year": 2025,
+      "override": null
+    },
+    "tmdbId": 1327862,
+    "officialTitle": "Regretting You",
+    "releaseDate": "2025-10-22",
+    "year": 2025,
+    "decade": "2020s",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "overview": "Morgan Grant and her daughter Clara explore what's left behind after a devastating accident reveals a shocking betrayal and forces them to confront family secrets, redefine love, and rediscover each other.",
+    "posterPath": "/z4gVnxTaks3anTycwKjDmvQSuWt.jpg",
+    "stars": [
+      "Allison Williams",
+      "Mckenna Grace",
+      "Dave Franco",
+      "Mason Thames",
+      "Scott Eastwood"
+    ],
+    "directors": [
+      "Josh Boone"
+    ],
+    "studios": [
+      "Harbinger Pictures",
+      "Frayed Pages Media",
+      "Domain Entertainment",
+      "Constantin Film",
+      "North.Five.Six."
+    ],
+    "status": "matched",
+    "fetchedAt": "2026-12-18"
+  },
+  {
+    "number": 981,
     "myTitle": "Along Came Polly",
     "input": {
       "title": "Along Came Polly",
@@ -37179,7 +37218,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 981,
+    "number": 982,
     "myTitle": "Mudborn",
     "input": {
       "title": "Mudborn",
@@ -37214,7 +37253,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 982,
+    "number": 983,
     "myTitle": "License to Wed",
     "input": {
       "title": "License to Wed",
@@ -37253,7 +37292,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 983,
+    "number": 984,
     "myTitle": "Cosmic Princess Kaguya",
     "input": {
       "title": "Cosmic Princess Kaguya",
@@ -37292,7 +37331,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 984,
+    "number": 985,
     "myTitle": "Casino",
     "input": {
       "title": "Casino",
@@ -37330,7 +37369,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 985,
+    "number": 986,
     "myTitle": "Gaslit by my Husband",
     "input": {
       "title": "Gaslit by my Husband",
@@ -37367,7 +37406,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 986,
+    "number": 987,
     "myTitle": "Rain Man",
     "input": {
       "title": "Rain Man",
@@ -37403,7 +37442,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 987,
+    "number": 988,
     "myTitle": "Blended",
     "input": {
       "title": "Blended",
@@ -37440,7 +37479,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 988,
+    "number": 989,
     "myTitle": "Deadstream",
     "input": {
       "title": "Deadstream",
@@ -37480,7 +37519,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 989,
+    "number": 990,
     "myTitle": "Zombieland 2: Double Tap",
     "input": {
       "title": "Zombieland 2: Double Tap",
@@ -37517,7 +37556,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 990,
+    "number": 991,
     "myTitle": "Saw X",
     "input": {
       "title": "Saw X",
@@ -37554,7 +37593,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 991,
+    "number": 992,
     "myTitle": "Obsession",
     "input": {
       "title": "Obsession",
@@ -37592,7 +37631,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 992,
+    "number": 993,
     "myTitle": "Spider-Man Brand New Day",
     "input": {
       "title": "Spider-Man Brand New Day",
@@ -37631,7 +37670,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 993,
+    "number": 994,
     "myTitle": "Karen",
     "input": {
       "title": "Karen",
@@ -37667,7 +37706,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 994,
+    "number": 995,
     "myTitle": "The Housemaid",
     "input": {
       "title": "The Housemaid",
@@ -37705,7 +37744,7 @@
     "fetchedAt": "2026-10-25"
   },
   {
-    "number": 995,
+    "number": 996,
     "myTitle": "Backrooms",
     "input": {
       "title": "Backrooms",
@@ -37745,7 +37784,7 @@
     "fetchedAt": "2026-11-02"
   },
   {
-    "number": 996,
+    "number": 997,
     "myTitle": "The Hunger Games: Sunrise on the Reaping",
     "input": {
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -37784,7 +37823,7 @@
     "fetchedAt": "2026-12-08"
   },
   {
-    "number": 997,
+    "number": 998,
     "myTitle": "Violent Night",
     "input": {
       "title": "Violent Night",
@@ -37820,7 +37859,7 @@
     "fetchedAt": "2026-12-18"
   },
   {
-    "number": 998,
+    "number": 999,
     "myTitle": "The Prestige",
     "input": {
       "title": "The Prestige",
@@ -37859,7 +37898,7 @@
     "fetchedAt": "2026-12-18"
   },
   {
-    "number": 999,
+    "number": 1000,
     "myTitle": "Avengers: Doomsday",
     "input": {
       "title": "Avengers: Doomsday",
