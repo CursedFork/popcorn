@@ -37935,5 +37935,44 @@
     ],
     "status": "unreleased",
     "fetchedAt": "2026-10-25"
+  },
+  {
+    "number": 1001,
+    "myTitle": "The Grinch",
+    "input": {
+      "title": "The Grinch",
+      "year": 2018,
+      "override": null
+    },
+    "tmdbId": 360920,
+    "officialTitle": "The Grinch",
+    "releaseDate": "2018-11-08",
+    "year": 2018,
+    "decade": "2010s",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "overview": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things.",
+    "posterPath": "/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
+    "stars": [
+      "Benedict Cumberbatch",
+      "Cameron Seely",
+      "Rashida Jones",
+      "Kenan Thompson",
+      "Tristan O'Hare"
+    ],
+    "directors": [
+      "Yarrow Cheney",
+      "Scott Mosier"
+    ],
+    "studios": [
+      "Illumination",
+      "Universal Pictures"
+    ],
+    "status": "matched",
+    "fetchedAt": "2026-12-23"
   }
 ]

@@ -1001,6 +1001,7 @@
 998. Violent Night (2022)
 999. The Prestige (2006)
 1000. Avengers: Doomsday
+1001. The Grinch (2018)
 
 # Dropped on purpose, so they have no number here. To bring one back, add it as a numbered line
 # wherever you want it in the order (the lines after it move down by one when you renumber).

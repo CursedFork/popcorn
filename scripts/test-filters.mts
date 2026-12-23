@@ -132,14 +132,12 @@ check('Flipping the toggle changes order but never the set of movies', () => {
   assert.deepEqual([...nums(sortMovies(subset, 'mine'))].sort((a, b) => a - b), [...nums(sortMovies(subset, 'release'))].sort((a, b) => a - b));
 });
 
-check('Your numbers run 1 to the end with no gaps, and Doomsday is last in my order but not pinned', () => {
+check('Your numbers run 1 to the end with no gaps, and Doomsday is not pinned anywhere', () => {
   const mine = sortMovies(movies, 'mine');
   assert.deepEqual(nums(mine), movies.map((_, i) => i + 1));
-  assert.equal(mine.at(-1)!.number, DOOMSDAY);
-  assert.equal(DOOMSDAY, movies.length);
   const rel = sortMovies(movies, 'release');
   const doomsday = rel.findIndex((m) => m.number === DOOMSDAY);
-  console.log(`      numbers 1 to ${movies.length}; #${DOOMSDAY} is last in my order and at position ${doomsday + 1} of ${rel.length} in release order`);
+  console.log(`      numbers 1 to ${movies.length}; #${DOOMSDAY} is at position ${doomsday + 1} of ${rel.length} in release order`);
 });
 
 console.log('\n--- THE SUMMARY SENTENCE ---');
@@ -454,7 +452,8 @@ check('Best rated order: best grade first, ties in your number order, ungraded l
     if (sa === sb) assert.ok(a.number < b.number, 'ties keep your order');
   }
   assert.equal(sorted[0].rating, 'S+');
-  assert.equal(sorted.at(-1)!.rating, null);
+  // Once every movie is graded there is no ungraded one to sit last, so the worst grade does.
+  if (movies.some((m) => !m.rating)) assert.equal(sorted.at(-1)!.rating, null);
   console.log(`      first: ${sorted.slice(0, 3).map((m) => `#${m.number} ${m.title} ${m.rating}`).join(' | ')}`);
 });
 
