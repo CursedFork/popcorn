@@ -37974,5 +37974,77 @@
     ],
     "status": "matched",
     "fetchedAt": "2026-12-23"
+  },
+  {
+    "number": 1002,
+    "myTitle": "The Gray Man",
+    "input": {
+      "title": "The Gray Man",
+      "year": 2022,
+      "override": null
+    },
+    "tmdbId": 725201,
+    "officialTitle": "The Gray Man",
+    "releaseDate": "2022-07-13",
+    "year": 2022,
+    "decade": "2020s",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "overview": "When a shadowy CIA agent uncovers damning agency secrets, he's hunted across the globe by a sociopathic rogue operative who's put a bounty on his head.",
+    "posterPath": "/8cXbitsS6dWQ5gfMTZdorpAAzEH.jpg",
+    "stars": [
+      "Ryan Gosling",
+      "Chris Evans",
+      "Ana de Armas",
+      "Billy Bob Thornton",
+      "Jessica Henwick"
+    ],
+    "directors": [
+      "Joe Russo",
+      "Anthony Russo"
+    ],
+    "studios": [
+      "AGBO",
+      "Roth-Kirschenbaum Films"
+    ],
+    "status": "matched",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "number": 1003,
+    "myTitle": "Love Hard",
+    "input": {
+      "title": "Love Hard",
+      "year": 2021,
+      "override": null
+    },
+    "tmdbId": 734265,
+    "officialTitle": "Love Hard",
+    "releaseDate": "2021-11-05",
+    "year": 2021,
+    "decade": "2020s",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "overview": "An LA girl, unlucky in love, falls for an East Coast guy on a dating app and decides to surprise him for Christmas, only to discover that she's been catfished. But the object of her affection actually lives in the same town, and the guy who duped her offers to set them up if she pretends to be his own girlfriend for the holidays.",
+    "posterPath": "/issJnV3iSZCMxUHXJPnqC56d7PE.jpg",
+    "stars": [
+      "Nina Dobrev",
+      "Jimmy O. Yang",
+      "Darren Barnet",
+      "James Saito",
+      "Rebecca Staab"
+    ],
+    "directors": [
+      "Hernán Jiménez"
+    ],
+    "studios": [
+      "Wonderland Sound and Vision"
+    ],
+    "status": "matched",
+    "fetchedAt": "2026-12-25"
   }
 ]
