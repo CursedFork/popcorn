@@ -279,12 +279,15 @@ check('Sentences with a search phrase read plainly', () => {
 
 console.log('\n--- SURPRISE ME ---');
 
+// Every real movie may be out, so pretend one is still coming to keep that rule tested.
+const withSoon = movies.map((m) => (m.number === DOOMSDAY ? { ...m, comingSoon: true } : m));
+
 check('It never picks a "Coming soon" movie', () => {
-  for (let i = 0; i < 3000; i++) assert.notEqual(pickSurprise(movies, null)!.number, DOOMSDAY);
+  for (let i = 0; i < 3000; i++) assert.notEqual(pickSurprise(withSoon, null)!.number, DOOMSDAY);
 });
 
 check('It says so (null) when nothing can be picked', () => {
-  const doomsday = movies.filter((m) => m.number === DOOMSDAY);
+  const doomsday = withSoon.filter((m) => m.number === DOOMSDAY);
   assert.equal(pickSurprise([], null), null);
   assert.equal(pickSurprise(doomsday, null), null);
   const none = filterMovies(movies, pick({ star: ['Tom Hanks'], genre: ['Horror'] }), 'strict');
@@ -313,7 +316,7 @@ check('With a single choice left, it picks it even if it was the last pick', () 
   assert.equal(canPickAnother(one), false);
   assert.equal(canPickAnother(movies), true);
   // a "Coming soon" movie next to one real movie still counts as one choice
-  assert.equal(canPickAnother(movies.filter((m) => [screamNumber, DOOMSDAY].includes(m.number))), false);
+  assert.equal(canPickAnother(withSoon.filter((m) => [screamNumber, DOOMSDAY].includes(m.number))), false);
 });
 
 check('It only picks from the current results, and can reach every one of them', () => {
@@ -366,7 +369,6 @@ check('Oldest, newest and average release year', () => {
   assert.equal(stats.newest!.number, dated.at(-1)!.number);
   const years = raw.filter((m) => m.status !== 'unreleased' && m.year !== null).map((m) => m.year!);
   assert.equal(stats.averageYear, years.reduce((a, b) => a + b, 0) / years.length);
-  assert.notEqual(stats.newest!.number, DOOMSDAY);
   console.log(`      oldest #${stats.oldest!.number} ${stats.oldest!.title} (${stats.oldest!.year}), newest #${stats.newest!.number} ${stats.newest!.title} (${stats.newest!.year}), average ${stats.averageYear!.toFixed(1)}`);
 });
 
